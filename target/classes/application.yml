@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/tradingdb
+    username: root
+    password: admin
+  jpa:
+    hibernate:
+      ddl-auto: update
+reservation:
+  expiry-minutes: 15
+management:
+  endpoints.web.exposure.include: '*'
